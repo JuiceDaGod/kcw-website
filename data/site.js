@@ -48,6 +48,7 @@ window.KCW_SITE = {
     { youtube: "1FEtsYCvEhE", title: "KCW Breaks Its Silence: Abuse & Bullying Have NO Place in Wrestling!", kind: "Statement" }
   ],
   tiktokHighlights: [
+    { url: "https://www.tiktok.com/@krazycwrestling/video/7713688999117786398", title: "Vertabreaker vs The Fly Guy — that finish", img: "https://i.ytimg.com/vi/WWOweQHSyGg/hqdefault.jpg" },
     { url: "https://www.tiktok.com/@krazycwrestling/video/7713005072770141471", title: "Sunday Night SWARM | Episode 1: Enter the Hive!", img: "https://i.ytimg.com/vi/ZvF_7K061oA/hqdefault.jpg" },
     { url: "https://www.tiktok.com/@krazycwrestling/video/7704129530713181470", title: "The Swarm is Coming! — Sunday Night Swarm teaser", img: "assets/img/sunday-night-swarm.jpg" }
   ],
