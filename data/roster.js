@@ -42,6 +42,7 @@ window.KCW_ROSTER = [
     merch: { type: "concept", image: "assets/merch/vertabreaker-tee.jpg", design: "assets/merch/vertabreaker-design.jpg", title: "Vertabreaker Tron concept tee", kind: "tron", source: "Official KCW Tron title card (YouTube: Vertabreaker KCW Tron)" },
     intro: { youtube: "gcMrXoAlM04", tiktok: KCW_TT + "7690353191942196511" },
     matches: [
+      { title: "HOW DID HE LAND THAT?! (KCW short)", youtube: "C4KvY5hCB_0", promotion: "KCW", kcw: true },
       { title: "Vertabreaker vs Johnny Hellhound (Primal Conflict Championship)", youtube: "YXmO4RCDfRE", promotion: "KCW", kcw: true },
       { title: "Vertabreaker vs The Fly Guy (TV Edit)", youtube: "WWOweQHSyGg", promotion: "KCW", kcw: true },
       { title: "Vertabreaker & Havok vs Dom Paretti & Jordyn Grange (TV Edit)", youtube: "JslPWMec9p4", promotion: "KCW", kcw: true },
@@ -289,6 +290,7 @@ window.KCW_ROSTER = [
     merch: { type: "concept", image: "assets/merch/chris-black-tee.jpg", design: "assets/merch/chris-black-design.jpg", title: "Chris Black Tron concept tee", kind: "tron", source: "Official KCW Tron title card (YouTube: Bajan Ras Chris Black KCW Tron)" },
     intro: { youtube: "Y8nlUjScX6w", tiktok: KCW_TT + "7690646385418407198" },
     matches: [
+      { title: "Watch Out for the TRIPWIRE! | Sgt. Stryker vs. Chris Black (KCW short)", youtube: "KT9KGbNmlcU", promotion: "KCW", kcw: true },
       { title: "KCW (10/18/2026) — The Primal Mafia vs Jordyn Grange & Chris Black", youtube: "j1RJGqU-XBg", promotion: "KCW", date: "Oct 18, 2026", kcw: true },
       { title: "The Rebellious Bajan Chris Black vs Jordyn Grange", youtube: "hu7It_XEh0w", promotion: "KCW", kcw: true },
       { title: "The Primal Conflict Mafia vs Bajan Ras & Jordyn Grange", youtube: "B-Uc7Sx2YDM", promotion: "KCW", kcw: true },
@@ -312,6 +314,7 @@ window.KCW_ROSTER = [
     merch: { type: "concept", image: "assets/merch/sgt-stryker-tee.jpg", design: "assets/merch/sgt-stryker-design.jpg", title: "Sgt. Stryker Tron concept tee", kind: "tron", source: "Official KCW Tron title card (YouTube: Sgt. Stryker KCW Tron)" },
     intro: { youtube: "8LRP6XyF_HY", tiktok: KCW_TT + "7690640811616259359" },
     matches: [
+      { title: "Watch Out for the TRIPWIRE! | Sgt. Stryker vs. Chris Black (KCW short)", youtube: "KT9KGbNmlcU", promotion: "KCW", kcw: true },
       { title: "Danger Boy Alfredo & Wolverine vs Low Life & Sgt Stryker", youtube: "8xJG25ikYRo", promotion: "AWL" },
       { title: "6-Man Tag: Mr. X Jr, Sgt. Stryker & Blaze Brown vs Low Life, Havoc & Sycho Nix", youtube: "ndtL9BYwaPM", promotion: "Indie" },
       { title: "Low Life & Sgt. Stryker inducted into the Hall of Fame", youtube: "jB8EQkoHKic", promotion: "Hall of Fame", note: "Ceremony" }

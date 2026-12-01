@@ -42,12 +42,15 @@ window.KCW_SITE = {
   /* Official KCW YouTube uploads */
   featured: [
     { youtube: "ZvF_7K061oA", title: "KCW Sunday Night SWARM | Episode 1: Enter the Hive!", kind: "Episode" },
+    { youtube: "KT9KGbNmlcU", title: "Watch Out for the TRIPWIRE! | Sgt. Stryker vs. Chris Black", kind: "Short" },
+    { youtube: "C4KvY5hCB_0", title: "HOW DID HE LAND THAT?!", kind: "Short" },
     { youtube: "JSQBlBtw4SU", title: "Commissioner John Lowe: Get Ready for the Swarm!", kind: "Short" },
     { youtube: "cr0mFN021Lc", title: "KRAZY CHAMPIONSHIP WRESTLING", kind: "Short" },
     { youtube: "utENrM_GiTQ", title: "The KCW Theme Song", kind: "Short" },
     { youtube: "1FEtsYCvEhE", title: "KCW Breaks Its Silence: Abuse & Bullying Have NO Place in Wrestling!", kind: "Statement" }
   ],
   tiktokHighlights: [
+    { url: "https://www.tiktok.com/@krazycwrestling/video/7713785065183972639", title: "Watch out for the Tripwire! Sgt. Stryker vs Bajan Ras Chris Black", img: "https://i.ytimg.com/vi/KT9KGbNmlcU/hq2.jpg" },
     { url: "https://www.tiktok.com/@krazycwrestling/video/7713688999117786398", title: "Vertabreaker vs The Fly Guy — that finish", img: "https://i.ytimg.com/vi/WWOweQHSyGg/hqdefault.jpg" },
     { url: "https://www.tiktok.com/@krazycwrestling/video/7713005072770141471", title: "Sunday Night SWARM | Episode 1: Enter the Hive!", img: "https://i.ytimg.com/vi/ZvF_7K061oA/hqdefault.jpg" },
     { url: "https://www.tiktok.com/@krazycwrestling/video/7704129530713181470", title: "The Swarm is Coming! — Sunday Night Swarm teaser", img: "assets/img/sunday-night-swarm.jpg" }
