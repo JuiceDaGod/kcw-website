@@ -28,7 +28,7 @@ window.KCW_SITE = {
 
   /* Shows. Dates use ISO format with Eastern Time offset (-05:00 in winter). */
   events: [
-    { title: "KCW Sunday Night Swarm — Episode 2", start: "2026-11-29T19:00:00-05:00",
+    { title: "KCW Sunday Night Swarm — Episode 2: The Swarm Continues!", start: "2026-12-06T19:00:00-05:00",
       where: "Streaming on YouTube, Facebook, Instagram & TikTok",
       blurb: "Right back in the ring Sunday night, with a new episode every Sunday at 7 PM Eastern.",
       source: "KCW Instagram" }
